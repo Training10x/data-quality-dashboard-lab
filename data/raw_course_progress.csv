@@ -1,0 +1,12 @@
+learner_id,learner_name,course,status,progress_percent,hours_spent
+L001, Asha Rao ,Python Basics,In Progress,72,8.5
+L002,Rahul Sen,Python Basics,Completed,100,12
+L003,Meera Das,Data Foundations,,100,10
+L004,John Paul,Data Foundations,In Progress,forty,4
+L005,Sana Ali,Web Fundamentals,Not Started,0,0
+L006,Vikram N,Web Fundamentals,In Progress,125,9
+L007,Diya S,Python Basics,Completed,100,11
+L007,Diya S,Python Basics,Completed,100,11
+L008,,Data Foundations,In Progress,55,6
+L009,Kiran M,Web Fundamentals,,0,0.5
+L010,Nila Roy,Python Basics,In Progress,88,9.5
